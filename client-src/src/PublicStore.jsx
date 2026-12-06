@@ -232,7 +232,7 @@ export default function PublicStore({ staffEntry } = {}) {
     document.addEventListener("visibilitychange", check);
     return () => { clearInterval(timer); document.removeEventListener("visibilitychange", check); };
   }, [cartCount, order, sending]);
-  const deliveryFee = Number(catalog?.fraisLivraison ?? 1000);
+  const deliveryFee = Number(catalog?.fraisLivraison ?? 1500);
   const total = foodTotal + deliveryFee;
   // Abonné : le repas du jour est inclus (un seul plat, ou le même plat en plusieurs exemplaires : le premier est inclus). Tout le reste est payant.
   const mealUsed = Boolean(subView?.mealUsedToday);

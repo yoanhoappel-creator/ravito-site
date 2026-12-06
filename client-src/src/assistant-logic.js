@@ -53,7 +53,7 @@ export function suggestText(s) {
 export function replyText(intent, ctx = {}) {
   switch (intent) {
     case "hello": return "Coucou, et bienvenue chez RAVITO ! 😊 Je suis là pour t'aider : voir les menus du jour, commander ou suivre ta commande. Dis-moi ce qui te ferait plaisir !";
-    case "delivery": return `Bonne question ! La livraison est estimée à ${money(ctx.deliveryFee ?? 1000)} par commande. Pas de mauvaise surprise : le total exact s'affiche dans ton panier avant l'envoi de ta demande.`;
+    case "delivery": return `Bonne question ! La livraison est estimée à ${money(ctx.deliveryFee ?? 1500)} par commande. Pas de mauvaise surprise : le total exact s'affiche dans ton panier avant l'envoi de ta demande.`;
     case "how": return "Avec plaisir, c'est très simple 😊 1) Choisis un restaurant et tes plats. 2) Vérifie ton panier. 3) Indique ton nom, ton téléphone et ton adresse. 4) Le restaurant confirme ta commande. Tu ne risques rien : ta commande n'est définitive qu'après sa confirmation, et tu peux la suivre ici à tout moment.";
     case "payment": return paymentText(ctx.payment, Boolean(ctx.paiementAuto));
     case "suggest": return suggestText(ctx.suggestions);

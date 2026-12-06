@@ -15,7 +15,7 @@
     { target: "#menus .btn-p", title: "Les menus du jour", text: "Ce bouton ouvre l'application RAVITO : tu y vois les plats d'aujourd'hui, tu les commandes et tu suis ta livraison." },
     { target: "#formules .plans", title: "Choisis ta formule", text: "Basique pour l'essentiel, Intermédiaire avec l'eau incluse, Premium avec eau et jus et tout le catalogue. Prix à la semaine ou au mois." },
     { target: "#formules .pick", title: "Choisir une formule", text: "Ce bouton pré-remplit le formulaire avec la formule que tu as choisie : tu n'as plus qu'à donner tes coordonnées." },
-    { target: "#seg", title: "Abonnement ou commande à l'unité ?", text: "« Je m'abonne » = 5 repas par semaine. « Commande à l'unité » = un repas au prix du restaurant, plus 1 000 FCFA de livraison." },
+    { target: "#seg", title: "Abonnement ou commande à l'unité ?", text: "« Je m'abonne » = 5 repas par semaine. « Commande à l'unité » = un repas au prix du restaurant, plus 1 500 FCFA de livraison." },
     { target: "#nom", title: "Tes coordonnées", text: "Ton nom, ton téléphone, puis le lieu de livraison (quartier, repère, bureau ou maison) et l'heure souhaitée.", scrollTo: "#commander .order" },
     { target: "#note", title: "Tes demandes spéciales", text: "Sans piment, sans oignon, avec oignon, sans mayonnaise, sans aromate… Écris-le ici, le restaurant en tiendra compte." },
     { target: "#send", title: "Envoyer sur WhatsApp", text: "Ça ouvre WhatsApp avec ton message déjà écrit : tu n'as plus qu'à l'envoyer. L'équipe RAVITO te répond pour confirmer." },

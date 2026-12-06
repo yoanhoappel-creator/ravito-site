@@ -58,7 +58,7 @@
     if (/paie|payer|paiement|airtel|mobi|moov|carte bancaire|esp[eè]ce|d[eé]p[oô]t|capture/.test(t)) return payText();
     if (/sais pas|sait pas|sugg[eè]re|conseil|id[eé]e|populaire|quoi (manger|commander)|h[eé]site/.test(t)) return suggestReply();
     if (/abonn|formule|semaine|mois|basique|premium|interm/.test(t)) return "3 formules, 5 repas du lundi au vendredi, livraison incluse : Basique 10 000 FCFA/sem (40 000/mois), Intermédiaire 14 500 FCFA/sem (55 000/mois, eau incluse), Premium 23 000 FCFA/sem (88 000/mois, eau et jus inclus). Laquelle te tente ?";
-    if (/prix|tarif|co[uû]t|livraison|combien/.test(t)) return "Sans abonnement : prix du plat + 1 000 FCFA de livraison. Avec un abonnement, la livraison est incluse ! 😉";
+    if (/prix|tarif|co[uû]t|livraison|combien/.test(t)) return "Sans abonnement : prix du plat + 1 500 FCFA de livraison. Avec un abonnement, la livraison est incluse ! 😉";
     if (/bonjour|salut|hello|coucou|bonsoir/.test(t)) return "Salut ! 👋 Je peux préparer ta commande étape par étape, ou répondre à tes questions.";
     return "Je peux préparer ta commande étape par étape : touche « Commander avec l'assistant » 🔥";
   }
